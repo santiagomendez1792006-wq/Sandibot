@@ -1,0 +1,2 @@
+# Sandibot
+Bot de discord
